@@ -1,0 +1,17 @@
+[Unit]
+Description=AgentDispatcher — deliver tasks to AI agents
+After=network.target
+
+[Service]
+Type=simple
+User=<your-user>
+WorkingDirectory=/path/to/AgentDispatcher
+ExecStart=/usr/bin/python3 /path/to/AgentDispatcher/agent-dispatcher.py serve
+Restart=always
+RestartSec=5
+StandardOutput=journal
+StandardError=journal
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=multi-user.target

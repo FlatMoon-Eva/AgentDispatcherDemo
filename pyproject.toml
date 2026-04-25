@@ -1,0 +1,5 @@
+[project]
+name = "agent-dispatcher"
+version = "0.2.0"
+description = "Dispatch tasks to AI agents via ACP or shell, with ack tracking"
+requires-python = ">=3.10"
